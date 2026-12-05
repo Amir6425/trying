@@ -22,3 +22,16 @@
 رندر مجدد: `npx remotion render Demo videos/demo.mp4`
 
 اسکریپت setup کش npm را در مسیر موقت و Chrome را در `node_modules/.cache/cvk` نگه می‌دارد تا در محیط‌های بدون sudo هم قابل استفاده باشد.
+
+## بازسازی رفرنس صدام
+
+نسخهٔ فارسی با شخصیت‌های اختصاصی و ۱۹ صحنهٔ انیمیشن دوبعدی، بدون گویندگی:
+
+- ویدیو: `videos/saddam-recreation-fa.mp4`
+- زیرنویس جداگانه: `videos/saddam-recreation-fa.srt`
+- شیت شخصیت‌ها: `assets/characters/saddam-cast.png`
+- کد و راهنمای رندر: `src/v01/README.md`
+
+```bash
+npx remotion render Saddam-Recreation videos/saddam-recreation-fa.mp4 --concurrency=2
+```
