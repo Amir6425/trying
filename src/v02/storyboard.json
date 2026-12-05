@@ -1,0 +1,253 @@
+{
+  "fps": 30,
+  "frames": 2100,
+  "duration": 70,
+  "audio": "public/audio/saddam-reference.m4a",
+  "scenes": [
+    {
+      "scene": "hook",
+      "startFrame": 0,
+      "endFrameExclusive": 172,
+      "referenceEnglish": "In 2003, the most wanted man on Earth was hiding in a hole just big enough to lie down in.",
+      "persian": "سال ۲۰۰۳، تحت‌تعقیب‌ترین مرد دنیا در گودالی پنهان شده بود؛ فقط به‌اندازهٔ دراز کشیدن.",
+      "visualActions": [
+        "حرکت دوربین در مزرعه",
+        "نور چراغ متحرک",
+        "نمای نزدیک دریچه",
+        "تنفس و حرکت سر در مخفیگاه"
+      ],
+      "reviewFrame": 86
+    },
+    {
+      "scene": "palace",
+      "startFrame": 172,
+      "endFrameExclusive": 323,
+      "referenceEnglish": "Saddam Hussein had ruled Iraq for twenty-four years. Palaces, statues, his face on every wall.",
+      "persian": "صدام حسین ۲۴ سال بر عراق حکومت کرده بود؛ کاخ‌ها، مجسمه‌ها و تصویرش روی هر دیوار.",
+      "visualActions": [
+        "حرکت مستقل سر و بدن",
+        "تغییر نما به مجسمه",
+        "حرکت دوربین روی قاب‌های عکس"
+      ],
+      "reviewFrame": 247
+    },
+    {
+      "scene": "invasion",
+      "startFrame": 323,
+      "endFrameExclusive": 387,
+      "referenceEnglish": "Then the invasion came, and he vanished.",
+      "persian": "بعد حمله آغاز شد و او ناپدید شد.",
+      "visualActions": [
+        "راه رفتن سربازها با زانو و آرنج مستقل",
+        "محو شدن صدام"
+      ],
+      "reviewFrame": 355
+    },
+    {
+      "scene": "search",
+      "startFrame": 387,
+      "endFrameExclusive": 508,
+      "referenceEnglish": "For eight months, American soldiers raided farm after farm. Nothing.",
+      "persian": "هشت ماه، سربازان آمریکایی مزرعه‌به‌مزرعه یورش بردند؛ اما خبری از او نبود.",
+      "visualActions": [
+        "قدم‌های پیوسته",
+        "چرخش نور چراغ",
+        "نمایش گذر هشت ماه"
+      ],
+      "reviewFrame": 447
+    },
+    {
+      "scene": "family",
+      "startFrame": 508,
+      "endFrameExclusive": 600,
+      "referenceEnglish": "So they started asking his family. Nearly forty relatives.",
+      "persian": "پس از نزدیک به ۴۰ نفر از بستگانش پرس‌وجو کردند.",
+      "visualActions": [
+        "حرکت سر و بدن بستگان",
+        "واکنش و حالت سرباز",
+        "نشان نزدیک به ۴۰ نفر"
+      ],
+      "reviewFrame": 554
+    },
+    {
+      "scene": "aide",
+      "startFrame": 600,
+      "endFrameExclusive": 726,
+      "referenceEnglish": "Finally, one of his closest aides talked. He named two farms near the Tigris River.",
+      "persian": "سرانجام یکی از نزدیک‌ترین دستیارانش زبان باز کرد: دو مزرعه در نزدیکی رود دجله.",
+      "visualActions": [
+        "خم شدن دستیار به سمت سرباز",
+        "اشارهٔ دست",
+        "معرفی دو مزرعه"
+      ],
+      "reviewFrame": 663
+    },
+    {
+      "scene": "map",
+      "startFrame": 726,
+      "endFrameExclusive": 870,
+      "referenceEnglish": "The Army called them Wolverine One and Wolverine Two, after the teenage rebels in the movie Red Dawn.",
+      "persian": "نام دو مزرعه را «ولورین یک» و «ولورین دو» گذاشتند؛ از نام شورشیان نوجوانِ فیلم «طلوع سرخ».",
+      "visualActions": [
+        "نشان‌گذاری هر دو مزرعه",
+        "مسیر متحرک روی دجله",
+        "ذکر شورشیان نوجوان فیلم طلوع سرخ"
+      ],
+      "reviewFrame": 798
+    },
+    {
+      "scene": "army",
+      "startFrame": 870,
+      "endFrameExclusive": 938,
+      "referenceEnglish": "Six hundred soldiers moved in after dark.",
+      "persian": "پس از تاریک شدن هوا، ۶۰۰ سرباز وارد عمل شدند.",
+      "visualActions": [
+        "راه رفتن دو سرباز پیش‌زمینه",
+        "حرکت جمعیت عمقی",
+        "چرخش نور چراغ‌ها",
+        "ذکر ۶۰۰ سرباز"
+      ],
+      "reviewFrame": 904
+    },
+    {
+      "scene": "empty",
+      "startFrame": 938,
+      "endFrameExclusive": 1016,
+      "referenceEnglish": "Wolverine One: empty. Wolverine Two: empty.",
+      "persian": "ولورین یک: خالی. ولورین دو: خالی.",
+      "visualActions": [
+        "نور انداختن به مزرعه",
+        "تعویض ولورین یک و دو",
+        "نمایش خالی بودن هر دو"
+      ],
+      "reviewFrame": 977
+    },
+    {
+      "scene": "hatch",
+      "startFrame": 1016,
+      "endFrameExclusive": 1132,
+      "referenceEnglish": "Then, between the two farms, a soldier brushed away some dirt and found a hatch.",
+      "persian": "بین دو مزرعه، سربازی خاک را کنار زد و یک دریچه پیدا کرد.",
+      "visualActions": [
+        "حرکت دست سرباز زانو‌زده",
+        "کنار رفتن خاک و پخش شدن ذرات",
+        "باز شدن لولایی دریچه"
+      ],
+      "reviewFrame": 1074
+    },
+    {
+      "scene": "inside",
+      "startFrame": 1132,
+      "endFrameExclusive": 1268,
+      "referenceEnglish": "Inside: a bearded man, a pistol, and seven hundred and fifty thousand dollars in cash.",
+      "persian": "داخل آن: مردی ریش‌دار، یک کلت و ۷۵۰ هزار دلار پول نقد.",
+      "visualActions": [
+        "تنفس و حرکت سر صدام",
+        "نمای واضح پول نقد",
+        "نمای واضح کلت",
+        "ذکر ۷۵۰ هزار دلار"
+      ],
+      "reviewFrame": 1200
+    },
+    {
+      "scene": "surrender",
+      "startFrame": 1268,
+      "endFrameExclusive": 1357,
+      "referenceEnglish": "He raised his hands and said he was willing to negotiate.",
+      "persian": "دست‌هایش را بالا برد و گفت آمادهٔ مذاکره است.",
+      "visualActions": [
+        "بالا آمدن از مخفیگاه",
+        "بالا بردن بازو و خم شدن آرنج",
+        "اعلام آمادگی مذاکره"
+      ],
+      "reviewFrame": 1312
+    },
+    {
+      "scene": "vent",
+      "startFrame": 1357,
+      "endFrameExclusive": 1413,
+      "referenceEnglish": "Luckily, his hole had its own air vent.",
+      "persian": "خوشبختانه مخفیگاهش دریچهٔ تهویه داشت.",
+      "visualActions": [
+        "جریان متحرک هوا در امتداد لولهٔ تهویه"
+      ],
+      "reviewFrame": 1385
+    },
+    {
+      "scene": "exit",
+      "startFrame": 1413,
+      "endFrameExclusive": 1470,
+      "referenceEnglish": "Unluckily, it had only one way out.",
+      "persian": "بدبختانه فقط یک راه خروج داشت.",
+      "visualActions": [
+        "مسیر خروج متحرک",
+        "نمای تنها راه خروج"
+      ],
+      "reviewFrame": 1441
+    },
+    {
+      "scene": "hiding",
+      "startFrame": 1470,
+      "endFrameExclusive": 1600,
+      "referenceEnglish": "It is the oldest rule of hide-and-seek: the best hiding spot is the one the seeker already checked.",
+      "persian": "قدیمی‌ترین قانون قایم‌باشک: بهترین مخفیگاه، جایی است که قبلاً آن را گشته‌اند.",
+      "visualActions": [
+        "عبور سرباز از روی مخفیگاه",
+        "ذکر قانون قایم‌باشک"
+      ],
+      "reviewFrame": 1535
+    },
+    {
+      "scene": "searched",
+      "startFrame": 1600,
+      "endFrameExclusive": 1691,
+      "referenceEnglish": "Soldiers had searched that exact area before.",
+      "persian": "سربازان قبلاً دقیقاً همان محدوده را گشته بودند.",
+      "visualActions": [
+        "بازگشت به جست‌وجوی قبلی",
+        "عبور سربازها از کنار دریچهٔ پوشیده"
+      ],
+      "reviewFrame": 1645
+    },
+    {
+      "scene": "news",
+      "startFrame": 1691,
+      "endFrameExclusive": 1799,
+      "referenceEnglish": "That night, the news went around the world in three words: “We got him.”",
+      "persian": "آن شب، خبر با سه کلمهٔ انگلیسی دور دنیا پیچید: «گرفتیمش.»",
+      "visualActions": [
+        "نمای نزدیک سرباز",
+        "حرکت سر",
+        "ظهور نقل قول گرفتیمش"
+      ],
+      "reviewFrame": 1745
+    },
+    {
+      "scene": "river",
+      "startFrame": 1799,
+      "endFrameExclusive": 1944,
+      "referenceEnglish": "In 1959, a young Saddam escaped a failed assassination plot by swimming across the Tigris.",
+      "persian": "سال ۱۹۵۹، صدامِ جوان پس از یک سوءقصد ناموفق، با شنا از عرض دجله گریخت.",
+      "visualActions": [
+        "حرکت جداگانهٔ هر دو دست",
+        "پیشروی در رودخانه",
+        "موج و پاشش آب",
+        "ذکر سال ۱۹۵۹ و سوءقصد ناموفق"
+      ],
+      "reviewFrame": 1871
+    },
+    {
+      "scene": "ending",
+      "startFrame": 1944,
+      "endFrameExclusive": 2100,
+      "referenceEnglish": "Forty-four years later, he was caught just a couple of hundred meters from the spot.",
+      "persian": "۴۴ سال بعد، او را تنها چندصد متر دورتر از همان نقطه دستگیر کردند.",
+      "visualActions": [
+        "صدام با دست‌های بالا میان سربازها",
+        "تغییر نما به نقشه",
+        "ذکر ۴۴ سال و چندصد متر فاصله"
+      ],
+      "reviewFrame": 2022
+    }
+  ]
+}

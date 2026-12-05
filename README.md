@@ -39,3 +39,7 @@ npx remotion render Saddam-Recreation videos/saddam-recreation-fa.mp4 --concurre
 ## نمونهٔ بازطراحی آغاز ویدیو
 
 `videos/saddam-opening-v02.mp4`: نمونهٔ حدود ۱۰٫۸ ثانیه‌ای با طراحی تصویری تازه، چهار نما، صدای رفرنس و زیرنویس فارسی. راهنمای رندر و محدودهٔ نمونه در `src/v02/README.md` است.
+
+## نسخهٔ کامل با طراحی تازه
+
+`videos/saddam-complete-v02.mp4`: نسخهٔ کامل ۷۰ثانیه‌ای با شخصیت‌های نقاشی‌شده، حرکت مفصل‌های دست‌وپا، صدای اصلی رفرنس و زیرنویس فارسی. زیرنویس جداگانه در `videos/saddam-complete-v02.srt` و راهنمای کامل در `src/v02/FULL-VIDEO.md` است. تطبیق تمام بخش‌های روایت و حرکت‌های هر صحنه در `src/v02/storyboard.json` ثبت شده است.

@@ -6,7 +6,7 @@
 // before starting a chunk once that many seconds have passed, prints "PARTIAL k/n" and exits with code 3 — run the
 // same command again and it continues from the next chunk.
 // Defaults: --gl=angle on Windows/macOS (GPU), --gl=swangle on Linux (CPU-only WebGL, e.g. a cloud VM). Pass your own
-// --gl / --concurrency to override.
+// --gl / --concurrency to override. Use --gl=default to keep the project/Chrome renderer default.
 import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
@@ -30,9 +30,9 @@ for (let a = 0, i = 0; a < total; a += chunk, i++) {
   const t0 = Date.now();
   // defaults, unless the caller passes the same flag (a repeated flag would reach remotion as an array)
   const gl = process.platform === "linux" ? "--gl=swangle" : "--gl=angle";
-  const defs = [gl, "--concurrency=1", "--timeout=180000", "--crf=14", "--log=error"].filter((d) => !extra.some((e) => e.split("=")[0] === d.split("=")[0]));
+  const defs = [...(extra.includes("--gl=default") ? [] : [gl]), "--concurrency=1", "--timeout=180000", "--crf=14", "--log=error"].filter((d) => !extra.some((e) => e.split("=")[0] === d.split("=")[0]));
   const tmp = f.replace(/\.mp4$/, ".part.mp4");
-  const r = spawnSync(process.platform === "win32" ? "npx.cmd" : "npx", ["remotion", "render", "src/index.ts", comp, tmp, `--frames=${a}-${b}`, ...defs, ...extra], { stdio: "inherit", shell: true });
+  const r = spawnSync(process.platform === "win32" ? "npx.cmd" : "npx", ["remotion", "render", "src/index.ts", comp, tmp, `--frames=${a}-${b}`, ...defs, ...extra.filter((e) => e !== "--gl=default")], { stdio: "inherit", shell: true });
   if (r.status !== 0 || !fs.existsSync(tmp)) { console.error("chunk failed", a, b); process.exit(1); }
   fs.renameSync(tmp, f); // only a finished chunk gets the final name, so an interrupted one is redone
   console.log(`chunk ${i + 1}/${n} frames ${a}-${b} done in ${Math.round((Date.now() - t0) / 1000)}s`);
