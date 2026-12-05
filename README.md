@@ -35,3 +35,7 @@
 ```bash
 npx remotion render Saddam-Recreation videos/saddam-recreation-fa.mp4 --concurrency=2
 ```
+
+## نمونهٔ بازطراحی آغاز ویدیو
+
+`videos/saddam-opening-v02.mp4`: نمونهٔ حدود ۱۰٫۸ ثانیه‌ای با طراحی تصویری تازه، چهار نما، صدای رفرنس و زیرنویس فارسی. راهنمای رندر و محدودهٔ نمونه در `src/v02/README.md` است.
