@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill,Sequence,interpolate,spring,useCurrentFrame,useVideoConfig} from 'remotion';
+import {AbsoluteFill,Audio,Sequence,staticFile,interpolate,spring,useCurrentFrame,useVideoConfig} from 'remotion';
 import {FONT_TEXT,FONT_NUM} from '../fonts';
 import {Character,castNames,Cast} from './Characters';
 import {Landscape,Palm,House,Hatch,Cash} from './World';
@@ -89,7 +89,7 @@ const Shot:React.FC<{item:typeof timeline[number];index:number}>=({item,index})=
   <div style={{position:'absolute',top:'72%',left:'8%',right:'8%',direction:'rtl',textAlign:'center',fontFamily:FONT_TEXT,fontSize:40,lineHeight:1.65,color:'#fff6df',textShadow:'0 2px 6px #15212c',opacity:enter,transform:`translateY(${(1-enter)*10}px)`}}>{caption}</div>
  </AbsoluteFill>;
 };
-export const SaddamRecreation:React.FC=()=> <AbsoluteFill>{timeline.map((item,index)=><Sequence key={item.scene} from={Math.round(item.start*30)} durationInFrames={Math.round(item.end*30)-Math.round(item.start*30)}><Shot item={item} index={index}/></Sequence>)}</AbsoluteFill>;
+export const SaddamRecreation:React.FC=()=> <AbsoluteFill><Audio src={staticFile("audio/saddam-reference.m4a")} />{timeline.map((item,index)=><Sequence key={item.scene} from={Math.round(item.start*30)} durationInFrames={Math.round(item.end*30)-Math.round(item.start*30)}><Shot item={item} index={index}/></Sequence>)}</AbsoluteFill>;
 export const CharacterSheet:React.FC=()=>{
  const cast=Object.keys(castNames) as Cast[];
  return <AbsoluteFill style={{background:'#f1e7d2'}}><svg viewBox="0 0 1440 1080" width="100%" height="100%"><Text x={720} y={72} size={40} fill="#354352">شخصیت‌های داستان</Text>{cast.map((kind,i)=><g key={kind}><Character kind={kind} x={180+i%4*360} y={465+Math.floor(i/4)*460} scale={1.25} frame={0}/><Text x={180+i%4*360} y={519+Math.floor(i/4)*460} size={25} fill="#354352">{castNames[kind]}</Text></g>)}</svg></AbsoluteFill>;
