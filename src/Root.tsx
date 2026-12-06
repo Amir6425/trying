@@ -1,5 +1,6 @@
 import "./index.css";
 import "./fonts";
+import { RebuiltFilm } from "./v04/Film";
 import { Composition } from "remotion";
 import { SimpleOpening } from "./v03/SimpleOpening";
 import { SimpleComplete } from "./v03/Complete";
@@ -17,6 +18,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Same scene, horizontal 1920x1080 (YouTube) */}
     <Composition id="Demo-Wide" component={Demo} width={1920} height={1080} fps={30} durationInFrames={240}
       defaultProps={demoSchema} />
+    <Composition id="Saddam-Rebuilt-v04" component={RebuiltFilm} width={1080} height={1920} fps={30} durationInFrames={2100} />
     <Composition id="Saddam-Simple-Full" component={SimpleComplete} width={1080} height={1920} fps={30} durationInFrames={2100} />
     <Composition id="Saddam-Simple-Opening" component={SimpleOpening} width={1080} height={1920} fps={30} durationInFrames={323} />
     <Composition id="Saddam-Premium-Full" component={PremiumComplete} width={1080} height={1920} fps={30} durationInFrames={2100} />
