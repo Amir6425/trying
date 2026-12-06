@@ -43,3 +43,7 @@ npx remotion render Saddam-Recreation videos/saddam-recreation-fa.mp4 --concurre
 ## نسخهٔ کامل با طراحی تازه
 
 `videos/saddam-complete-v02.mp4`: نسخهٔ کامل ۷۰ثانیه‌ای با شخصیت‌های نقاشی‌شده، حرکت مفصل‌های دست‌وپا، صدای اصلی رفرنس و زیرنویس فارسی. زیرنویس جداگانه در `videos/saddam-complete-v02.srt` و راهنمای کامل در `src/v02/FULL-VIDEO.md` است. تطبیق تمام بخش‌های روایت و حرکت‌های هر صحنه در `src/v02/storyboard.json` ثبت شده است.
+
+## نمونهٔ سبک ساده نزدیک به رفرنس فانوس دریایی
+
+`videos/saddam-simple-v03-opening.mp4`: نمونهٔ حدود ۱۰٫۸ثانیه‌ای داستان صدام با شخصیت‌های ساده و حرکت کنترل‌شدهٔ باز کردن دریچه. این نمونه برای بررسی سبک و حرکت است؛ راهنمای ساخت در `src/v03/README.md` قرار دارد.

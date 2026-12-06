@@ -1,6 +1,7 @@
 import "./index.css";
 import "./fonts";
 import { Composition } from "remotion";
+import { SimpleOpening } from "./v03/SimpleOpening";
 import { PremiumOpening } from "./v02/Opening";
 import { PremiumComplete } from "./v02/Complete";
 import { Demo, demoSchema } from "./demo/Demo";
@@ -15,6 +16,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Same scene, horizontal 1920x1080 (YouTube) */}
     <Composition id="Demo-Wide" component={Demo} width={1920} height={1080} fps={30} durationInFrames={240}
       defaultProps={demoSchema} />
+    <Composition id="Saddam-Simple-Opening" component={SimpleOpening} width={1080} height={1920} fps={30} durationInFrames={323} />
     <Composition id="Saddam-Premium-Full" component={PremiumComplete} width={1080} height={1920} fps={30} durationInFrames={2100} />
     <Composition id="Saddam-Premium-Opening" component={PremiumOpening} width={1080} height={1920} fps={30} durationInFrames={323} />
     <Composition id="Saddam-Recreation" component={SaddamRecreation} width={1080} height={1920} fps={30} durationInFrames={2100} />
