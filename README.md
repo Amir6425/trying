@@ -1,4 +1,8 @@
 # Code-to-Video Kit
+
+نسخهٔ کامل کارتونی صدام: [تماشای ویدیو](videos/saddam-simple-v03-full.mp4) · [زیرنویس فارسی](videos/saddam-simple-v03-full.fa.srt) · [جزئیات نسخه](src/v03/FULL-VIDEO.md)
+
+۷۰ ثانیه، صدای اصلی رفرنس، کلمات فارسی زردشونده، صف ۴۰ نفره و نماهای کاخ، مجسمه و عکس‌های دیواری.
 ساخت ویدیو با کد، کنار Claude Code.
 
 ## نصب

@@ -1,0 +1,22 @@
+export const scenes=[
+ {id:'hook',start:0,end:5.42,title:'صدام کجاست؟',sub:'عراق · ۲۰۰۳'},
+ {id:'palace',start:5.42,end:11.1,title:'۲۴ سال',sub:'حکومت بر عراق'},
+ {id:'invasion',start:11.1,end:12.92,title:'ناپدید شد',sub:'حمله به عراق'},
+ {id:'search',start:12.92,end:16.84,title:'۸ ماه',sub:'جست‌وجو در مزرعه‌ها'},
+ {id:'family',start:16.84,end:19.64,title:'۴۰ نفر',sub:'پرس‌وجو از بستگان'},
+ {id:'aide',start:19.64,end:24.12,title:'یک سرنخ',sub:'دستیار نزدیک صدام'},
+ {id:'map',start:24.12,end:28.7,title:'دو مزرعه',sub:'نزدیک رود دجله'},
+ {id:'army',start:28.7,end:30.98,title:'۶۰۰ سرباز',sub:'پس از تاریک شدن هوا'},
+ {id:'empty',start:30.98,end:33.72,title:'هیچ‌کس نبود',sub:'ولورین یک و ولورین دو'},
+ {id:'hatch',start:33.72,end:37.58,title:'بین دو مزرعه',sub:'کشف دریچه'},
+ {id:'inside',start:37.58,end:42.08,title:'زیرِ زمین',sub:'مرد ریش‌دار، کلت و پول'},
+ {id:'surrender',start:42.08,end:45.16,title:'آمادهٔ مذاکره',sub:'پایان پنهان شدن'},
+ {id:'vent',start:45.16,end:47.08,title:'راهِ هوا',sub:'دریچهٔ تهویه'},
+ {id:'exit',start:47.08,end:49.28,title:'فقط یک خروجی',sub:'راه دیگری نبود'},
+ {id:'hiding',start:49.28,end:53.58,title:'قانون قایم‌باشک',sub:'جایی که قبلاً گشته‌اند'},
+ {id:'searched',start:53.58,end:55.9,title:'همین محدوده',sub:'سربازان قبلاً اینجا را گشته بودند'},
+ {id:'news',start:55.9,end:59.86,title:'خبر جهانی',sub:'«گرفتیمش»'},
+ {id:'river',start:59.86,end:64.64,title:'۱۹۵۹',sub:'فرار از عرض دجله'},
+ {id:'ending',start:64.64,end:70,title:'۴۴ سال بعد',sub:'چندصد متر دورتر از همان نقطه'},
+] as const;
+export type SimpleScene=typeof scenes[number]['id'];
